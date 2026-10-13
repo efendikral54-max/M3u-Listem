@@ -1,7 +1,17 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="TRT 1" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/trt-1-tr.png" group-title="Ulusal",TRT 1
-https://sweet-truth-729d.han686314.workers.dev/?url=https%3A%2F%2Fhelga.iptv2022.com%2Ftrt_1%2Ftracks-v4a1%2Fmono.m3u8%3Ffilter.tracks%3Da1v1v2v3v4
+#EXTVLCOPT:http-referrer=https://saraydorf.de/tv/turk-tv1/index.html
+https://saraydorf.de/js/clean/index.php?url=http%3A%2F%2F89.187.191.41%2FTRT-1-HD-TR%2Ftracks-v1a1%2Fmono.ts.m3u8
+#EXTINF:-1 tvg-name="TRT 1" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/trt-1-tr.png" group-title="Ulusal",TRT 1
+#EXTVLCOPT:http-referrer=https://saraydorf.de/
+#EXTVLCOPT:http-origin=https://saraydorf.de
+https://ladyboy.ardastream2.cfd//trt1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="TRT 1" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/trt-1-tr.png" group-title="Ulusal",TRT 1
+#EXTVLCOPT:http-referrer=https://netsporgiris.pro/
+#EXTVLCOPT:http-origin=https://netsporgiris.pro
+https://andro.evrenesoglu149.click/checklist/androstreamlivetrt1.m3u8
 #EXTINF:-1 tvg-name="TRT 2" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/trt-2-tr.png" group-title="Ulusal",TRT 2
+#EXTVLCOPT:http-referrer=https://saraydorf.de/tv/turk-tv1/index.html
 https://sweet-truth-729d.han686314.workers.dev/?url=https%3A%2F%2Fhelga.iptv2022.com%2Ftrt_2%2Ftracks-v1a1%2Fmono.ts.m3u8%3Ffilter.tracks%3Da1v1v2v3v4
 #EXTINF:-1 tvg-name="TRT Turk" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/trt-turk-tr.png" group-title="Ulusal",TRT Turk
 https://tv-trtturk.medya.trt.com.tr/master_1080.m3u8

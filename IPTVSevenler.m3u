@@ -1,10 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="TRT 1" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/trt-1-tr.png" group-title="Ulusal",TRT 1
 #EXTVLCOPT:http-referrer=https://saraydorf.de/tv/turk-tv1/index.html
-https://saraydorf.de/js/clean/index.php?url=http%3A%2F%2F89.187.191.41%2FTRT-1-HD-TR%2Ftracks-v1a1%2Fmono.ts.m3u8
-#EXTINF:-1 tvg-name="TRT 2" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/trt-2-tr.png" group-title="Ulusal",TRT 2
-#EXTVLCOPT:http-referrer=https://saraydorf.de/tv/turk-tv1/index.html
-https://saraydorf.de/tv/playlist/public_html/tinhls_proxy.php?url=https%3A%2F%2Fsweet-truth-729d.han686314.workers.dev%2F%3Furl%3Dhttps%253A%252F%252Fhelga.iptv2022.com%252Fsh%252Ftrt_2%252Ftracks-v1a1%252Fmono.ts.m3u8
+https://ladyboy.yedektv.cfd//trt1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="TRT Turk" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/trt-turk-tr.png" group-title="Ulusal",TRT Turk
 https://tv-trtturk.medya.trt.com.tr/master_1080.m3u8
 #EXTINF:-1 tvg-name="TRT Avaz" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/trt-avaz-tr.png" group-title="Ulusal",TRT Avaz
@@ -39,13 +36,13 @@ https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8
 #EXTINF:-1 tvg-name="360" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/360-tr.png" group-title="Ulusal",360
 #EXTVLCOPT:http-referrer=https://saraydorf.de/tv/turk-tv1/index.html
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:120.0) Gecko/20100101 Firefox/120.0
-https://saraydorf.de/tv/playlist/public_html/tinhls_proxy.php?url=http%3A%2F%2Fexchange.cdnrdn.com%3A9090%2FTR%2F360tvhd-tr%2Ftracks-v1a1%2Fmono.m3u8%3Ftoken%3Dfilbox_oztnvqmfK83KS
-#EXTINF:-1 tvg-name="TV 2" tvg-id="" tvg-logo="https://imgs.search.brave.com/sDkY-lruwXe6WOsXaolLrqoyeWQW0QSIIcuTM34YwpA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc2Vla2xvZ28u/Y29tL2xvZ28tcG5n/LzI4LzIvcnRtLXR2/Mi1sb2dvLXBuZ19z/ZWVrbG9nby0yODUx/MzcucG5n" group-title="Ulusal",TV 2
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live_1080p3000000kbps/index.m3u8
+#EXTINF:-1 tvg-name="TV 2" tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmjwN504Lu-EOc1LKOXDO05R_oBXXX4oGOWjrzJ6Sk7g&s=10" group-title="Ulusal",TV 2
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2_1080p.m3u8
 #EXTINF:-1 tvg-name="TV 4" tvg-id="" tvg-logo="https://imgs.search.brave.com/I_bVWnioFJj3jWiVntvQ1_QwnS4Usde8H_f_Ij-tWRU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/dHVya21lZHlhLmNv/bS50ci9hc3NldHMv/aW1nL2xvZ28vbG9n/b190djQucG5nP1Y9/MTI" group-title="Ulusal",TV 4
 #EXTVLCOPT:http-referrer=https://saraydorf.de/tv/turk-tv1/index.html
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://saraydorf.de/tv/playlist/public_html/tinhls_proxy.php?url=http%3A%2F%2Fexchange.cdnrdn.com%3A9090%2FTR%2Ftv4hd-tr%2Ftracks-v1a1%2Fmono.m3u8%3Ftoken%3Dfilbox_oztnvqmfK83KS
+https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live_1080p3000000kbps/index.m3u8
 #EXTINF:-1 tvg-name="Fox" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/fox-tr.png" group-title="Ulusal",Fox
 #EXTVLCOPT:http-referrer=https://saraydorf.de/tv/turk-tv1/index.html
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
@@ -69,8 +66,6 @@ https://ensonhaber-live.ercdn.net/haberglobal/haberglobal_720p.m3u8
 https://tatatam.trt1sultanfatihss.workers.dev/https://ciner.daioncdn.net/bloomberght/bloomberght_720p.m3u8?app=201b9556-b11c-4d92-b264-f21fd24e9aaf&ce=3
 #EXTINF:-1 tvg-name="Ulusal Kanal" tvg-id="" tvg-logo="https://imgs.search.brave.com/94kjrGMyAQOi_SIMK1IGS9pdxda-_uGQ2ROwkK_Ikbc/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy9l/L2U3L1VsdXNhbF9L/YW5hbF9sb2dvLnBu/Zw" group-title="Haber",Ulusal Kanal
 https://internettv.guventechnology.com/hls/ulusaltv/index.m3u8
-#EXTINF:-1 tvg-name="TGRT Haber" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/tgrt-haber-tr.png" group-title="Haber",TGRT Haber
-https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber_1080p.m3u8
 #EXTINF:-1 tvg-name="TBMM" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/tbmm-tv-tr.png" group-title="Haber",TBMM
 https://meclistv-live.ercdn.net/meclistv/meclistv_720p.m3u8?e=&st=
 #EXTINF:-1 tvg-name="Ulke TV" tvg-id="" tvg-logo="https://imgs.search.brave.com/f43Jpp1iI6XadIPb60UpP-1dmOo-qHVWAOoTw-P8P_o/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pdHYy/MjQxODYudG1wLnRp/dmlidS5jb20udHI6/NjQzMC9pbWFnZXMv/cG9zdGVyLzIwMjUw/ODAxODM5MzMxLnBu/Zw" group-title="Haber",Ulke TV
@@ -83,70 +78,67 @@ https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e_1080p.m3u8
 https://tytturk-live.ercdn.net/tytturk/tytturk_720p.m3u8
 #EXTINF:-1 tvg-name="TV 100" tvg-id="" tvg-logo="https://imgs.search.brave.com/ghOIv8YGQM2cNY0WM3mtT1rZtaVXJVARGdjgI3eHKPY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9mb3Rv/LmhhYmVybGVyLmNv/bS9oYWJlci8yMDI2/LzA3LzE0L3R2MTAw/LWNhbmxpLWl6bGUt/ZmVuZXJiYWhjZS1s/YXNrLXR2MTAwLWtl/c2ludGlzaXpfNGJk/YzBkNmNkNl9hbXAu/anBn" group-title="Haber",TV 100
 https://tv.ensonhaber.com/tv100/tv100_1080p.m3u8
-#EXTINF:-1 tvg-name="TLC" tvg-id="" tvg-logo="https://imgs.search.brave.com/BIBol19g3atxU-qj_2zQGif_dpSJP3P9U3GCLH-iirE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc2Vla2xvZ28u/Y29tL2xvZ28tcG5n/LzIyLzIvdGxjLWxv/Z28tcG5nX3NlZWts/b2dvLTIyMDUzMC5w/bmc" group-title="Belgesel",TLC
+#EXTINF:-1 tvg-name="TLC" tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdq2U_5Q7aBUHc6m-b2tsXfCnimuZ5b5sf4BvssbzXJw&s=10" group-title="Belgesel",TLC
 #EXTVLCOPT:http-referrer=https://saraydorf.de/tv/turk-tv3/index.html
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://saraydorf.de/tv/playlist/public_html/tinhls_proxy.php?url=http%3A%2F%2Fexchange.cdnrdn.com%3A9090%2FTR%2Ftlc-tr%2Ftracks-v1a1%2Fmono.m3u8%3Ftoken%3Dfilbox_oztnvqmfK83KS
+https://yayin2.canlitv.fun/live/tlc.stream/playlist.m3u8?hash=3f5456d943c15dc2b5a3359c3cd1aa22
 #EXTINF:-1 tvg-name="Dmax" tvg-id="" tvg-logo="https://imgs.search.brave.com/WNyqLj5H80m3XzkoyYh95p7YCpxgIGJPqN2J_On8zg0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZnJl/cy03MWYzLmt4Y2Ru/LmNvbS9jaS9kZWZh/dWx0L2RtYXgucG5n" group-title="Belgesel",Dmax
 #EXTVLCOPT:http-referrer=https://saraydorf.de/tv/darktv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/dmax/index.m3u8
+https://yayin2.canlitv.fun/live/dmax.stream/playlist.m3u8?hash=3f5456d943c15dc2b5a3359c3cd1aa22
 #EXTINF:-1 tvg-name="Nature Time" tvg-id="" tvg-logo="https://yt3.googleusercontent.com/QjLbhhmxYP_tHilu9YO_nwjqIkDawsu0uXE3ps6UjQAeDlL3IoNeV6WtRLpYfUaOE35oMZz8RA=s160-c-k-c0x00ffffff-no-rj" group-title="Belgesel",Nature Time
 https://amg00090-blueantmedia-naturetime-samsungfr-yakbf.amagi.tv/ts-eu-w1-n2/playlist/amg00090-blueantmedia-naturetime-samsungfr/cb573f1f6573629098cf3a78d1f644826b371fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac725adb80148b61299bce8c37683f03409a5e5afba358b381be1f018732beb018408b2f5be79c42dbc014ed87d50f9f46d36bf810c99bed8ad246839b986af850af320c5b277ccdd478c19b0de6e8780853e8199c82cc3496c2e99c6a19c4206459eaf2cab17c8d62a4eb00b410fb3f9dfa35e2159f79a519a29b3ec83f68112333508bc85f6429a2f0b28db9425b13d835c39bbf5d55e39a387750cc7f98112a209ff3d25ee3a970c4e072d7e73b5e5092e068087381971b9aad339b904dcdbf8e7d62040e21179452b29f22f92ccf74a1c029fe3d27a4ccb75ade8fd552312d1ac8d01e9c2412b7df8494cc4e15fe204a0aa630821b3265c2623827a535afce752ca8361a89300afe5a1e8956b3ed7fa2e988b346739ef6f36fd323afb903d9f3428e683f520dfab20f57574370d5a137596837930bb49d9aa1440806ede5c4b195006f496a41122284f0f37f95c1917d4558911d762e246262fc6ee160d10446173d894f83de6e5ab146707da8f7451e300ab1c7be868bd3b0349677c1c0f03c6f761954b43d012979c0f4ea7df82b406a754d8a6c3511eae73bce71127a83c4350994fa24e3d40fe9abde4e8315eb/127/1920x1080_4716800/index.m3u8
-#EXTINF:-1 tvg-name="Travel 4K" tvg-id="" tvg-logo="https://imgs.search.brave.com/jqGiLB8MoGnJ6MgSbceLfxYH7II-QDhWrW_g4zEZk-M/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hLmpz/cmRuLmNvbS9obHMv/MjMwNjQvNGstdHJh/dmVsLXR2L3RodW1i/aF8yMDIyMDUzMV8x/ODM4MTguanBn" group-title="Belgesel",Travel 4K
+#EXTINF:-1 tvg-name="Travel 4K" tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbnK-ZazWmhDiJK-R-ZuH4qI0-lHRTyM9iDS4gyPHPmA&s=10" group-title="Belgesel",Travel 4K
 https://streams2.sofast.tv/umaxx/v1/01977dd01f661ebd47042b72b0c07c/01977dd12cc51ebd416a3eb5c6c77f/4k_travel_tv_2500k.m3u8
 #EXTINF:-1 tvg-name="Ciftci TV" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/ciftci-tv-tr.png" group-title="Belgesel",Ciftci TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/chunks.m3u8
-#EXTINF:-1 tvg-name="Tarim Turk" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/tarim-turk-tr.png" group-title="Belgesel",Tarim Turk
-#EXTVLCOPT:http-referrer=https://saraydorf.de/tv/playlist/public_html/tinhls_proxy.php?url=http%3A%2F%2Fexchange.cdnrdn.com%3A9090%2FTR%2Ftarimturk-tr%2Ftracks-v1a1%2Fmono.m3u8%3Ftoken%3Dfilbox_oztnvqmfK83KS
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://saraydorf.de/tv/playlist/public_html/tinhls_proxy.php?url=http%3A%2F%2Fexchange.cdnrdn.com%3A9090%2FTR%2Ftarimturk-tr%2Ftracks-v1a1%2Fmono.m3u8%3Ftoken%3Dfilbox_oztnvqmfK83KS
 #EXTINF:-1 tvg-name="Viasat History" tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT93dMNdzVo19Ch61nG_uHoQ8KpbgcqJuVBqw-5Ar2VtQ&s=10" group-title="Belgesel",Viasat History
-#EXTVLCOPT:http-referrer=https://saraydorf.de/tv/turk-tv1/index.html
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://saraydorf.de/tv/playlist/public_html/tinhls_proxy.php?url=http%3A%2F%2F65.108.239.207%2Fhistory%2Findex.m3u8
+http://185.244.37.56:8008/sunshine/mpL0eiabSrfPi2WImXYgPiXciJci4PwsX95unSPIBdukOyZCyVxkon1zt9o_Bu2PnsiRPTiT_Ct3CpQGDv-9hJT2W-MF-KRXdyvrVMJEOWCKjzdyjASqF8_JuMs1aJdc0rbZdnXb_UebsrBcSd22S0SYy4eJDVjvy7JJwHLgxqtiNdEYp-9yoraU9q1ui7Iios2lISqnzW6C61dyxQpttuG4xbOTpMk_AvYeJN9UJSxbXqfn-2ot1NIrQV6ykV-uLFDNrb8esx4h94viWeThSHIcTbC2KCMd_hfZfHDUbTTQ2rLzh1S0Bj0RsGQMGHZv/hls/index.m3u8
 #EXTINF:-1 tvg-name="Discovery ID" tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqVr1qVkuDKavhzIvN__Ma4vuQrlKB5hQ9FS6cDlPWCg&s" group-title="Belgesel",Discovery ID
-https://atakannn19833.lxi.be/vaybe.php?url=https://vavoo.to/vavoo-iptv/play/20954040600611bde9e160
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:120.0) Gecko/20100101 Firefox/120.0
+https://xbyte.lxi.be/vavo.php?ID=2095404060
 #EXTINF:-1 tvg-name="Discovery Science" tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsFutjsbdPstH6DHK_vjOR8l9inmS17rbkNb5jUegONA&s=10" group-title="Belgesel",Discovery Science
-#EXTVLCOPT:http-referrer=https://saraydorf.de/tv/turk-tv1/index.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://saraydorf.de/tv/playlist/public_html/tinhls_proxy.php?url=http%3A%2F%2F65.108.239.207%3A80%2Fdiscs%2Findex.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 14_1) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Safari/605.1.15
+https://xbyte.lxi.be/vavo.php?ID=3698852323
 #EXTINF:-1 tvg-name="Nat Geo Wild" tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShDyjZuq057LDwnHBcZX6afTqfX2mdhKcW55W4anF_Cg&s=10" group-title="Belgesel",Nat Geo Wild
-https://atakannn19833.lxi.be/vaybe.php?url=https://vavoo.to/vavoo-iptv/play/10783553250ea885deefe4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
+https://xbyte.lxi.be/vavo.php?ID=132416616
 #EXTINF:-1 tvg-name="Love Nature" tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQMfuJNg339PtB9Icu-O8YQdVa2ejkIUHRtrPoGkw3_w&s=10" group-title="Belgesel",Love Nature
-https://atakannn19833.lxi.be/vaybe.php?seg=https%3A%2F%2Fdh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com%2Fsunshine%2Fhlh5-BAWNNeLnMKHWqLZOHMMT7SFEPNLMa-K4_Gf9WxUcK3pzY_LNufD8hrBi6GMw05sJ4Ay57Rv5dAHKKl2vlRdDg3xVXtf36sBOI5xw_GlCHX2csJaaS1-CcsLMBZqggoT8hpuUFCrgRI-l4j8RMA6ldsCMgOhLJEjHPqHzj8Kq0dKnxJ4nCEle0ImeAB4o7mZHQDUlGSe08qZcUbSQGIPA-J7otmdpuN6oCAqgIpudbNgfNGEQXhkSG1SrdWkNu4gvG1eMsI7dVEqvnN53pe_0PZfMSHL-CehsGNsvCU%2Fhls%2F6b1574ba_896.ts
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1
+https://xbyte.lxi.be/vavo.php?ID=3578706863
 #EXTINF:-1 tvg-name="A Spor" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/a-spor-tr.png" group-title="Spor",A Spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_1080p.m3u8
 #EXTINF:-1 tvg-name="TRT Spor" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/trt-spor-tr.png" group-title="Spor",TRT Spor
 #EXTVLCOPT:http-referrer=https://saraydorf.de/tv/index.html
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:120.0) Gecko/20100101 Firefox/120.0
-https://saraydorf.de/tv/playlist/public_html/tinhls_proxy.php?url=https%3A%2F%2Ftgn.bozztv.com%2Feshgtv-dvrfl05%2Fgin-trtspor%2Ftracks-v1a1%2Fmono.m3u8%3Fnimblesessionid%3D2052078280
+https://4u7jetu5fnc.xyz/hls/channel_12.m3u8
 #EXTINF:-1 tvg-name="Mavi Spor" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/default-channel.png" group-title="Spor",Mavi Spor
-https://saraydorf.de/cors/tinhls_proxy.php?url=https://zeus728177.cfd/m/AYJrw5i9rNTSZq9PI9X2XMslA1hpBuRYsMcwkfqUEKTb_xNoz3HgfqOiVg
+https://cdn.streamgo.online/r2/237.m3u8
 #EXTINF:-1 tvg-name="Mavi Spor 2" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/default-channel.png" group-title="Spor",Mavi Spor 2
 https://andro.evrenesoglu101.click/checklist/androstreamlivets2.m3u8
 #EXTINF:-1 tvg-name="Mavi Spor 3" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/default-channel.png" group-title="Spor",Mavi Spor 3
-https://andro.evrenesoglu101.click/checklist/androstreamlivets3.m3u8
+https://cdn.streamgo.online/r2/237.m3u8
 #EXTINF:-1 tvg-name="Bizim Spor" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/default-channel.png" group-title="Spor",Bizim Spor
-https://zeus7779284.cfd/b1/index.txt
+https://papcanlitv.com/api/atom/beintv/mono.m3u8
 #EXTINF:-1 tvg-name="Bizim Spor Alternatif" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/default-channel.png" group-title="Spor",Bizim Spor Alternatif
 #EXTVLCOPT:http-referrer=https://saraydorf.de/tv/index.html
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://saraydorf.de/cors/tinhls_proxy.php?url=https://zeus728177.cfd/m/AQ_b_k6Gpqj7Qy0i_yKxcXMFiQaOoKT7G8T88uPqxAD7OMpACFB_8_FO-A
+https://newre.margutm.su/bein1tr/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Bizim Spor Alternatif 2" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/default-channel.png" group-title="Spor",Bizim Spor Alternatif 2
-https://atakannn19833.lxi.be/vaybe.php?url=https://vavoo.to/vavoo-iptv/play/38404756531618c87fcc66
+https://997.zirvedesin253.lol/zirve/mono.m3u8
 #EXTINF:-1 tvg-name="Bizim Spor Alternatif 3" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/default-channel.png" group-title="Spor",Bizim Spor Alternatif 3
-https://andro.evrenesoglu101.click/checklist/batutest.m3u8
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/tflix/media/b3a7b654f89d6e1e6e5dffebfc50749a3cb0e83e41e11b2a57ab5f98c550ee22/1798301187/aHR0cHM6Ly9uZXdyZS5tYXJndXRtLnN1L2JlaW4xdHIvdHJhY2tzLXYxYTEvbW9uby5tM3U4
 #EXTINF:-1 tvg-name="Bizim Spor 2" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/default-channel.png" group-title="Spor",Bizim Spor 2
 #EXTVLCOPT:http-referrer=https://saraydorf.de/tv/player/webplayer/?s=https://saraydorf.de/cors/tinhls_proxy.php?url=https://zeus728177.cfd/m/AZeC9SABvAjm0X-frGHthaZ8gYL5wJoCB9tR73Qmraz8o3bbloGO4NBpNw
-https://saraydorf.de/cors/tinhls_proxy.php?url=https://zeus728177.cfd/m/AbRrzZIB2isA9iNhXX-elOiqBsZTud-BrzGAZoaw7llX4l4nzNKb-NRxZw
+https://newre.margutm.su/bein2tr/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Bizim Spor 3" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/default-channel.png" group-title="Spor",Bizim Spor 3
-https://zeus728177.cfd/b3/index.txt
+https://newre.margutm.su/bein3tr/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Bizim Spor 4" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/default-channel.png" group-title="Spor",Bizim Spor 4
-https://zeus728177.cfd/b4/index.txt
+https://newre.margutm.su/bein4tr/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Bizim Spor 5" tvg-id="" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/default-channel.png" group-title="Spor",Bizim Spor 5
 #EXTVLCOPT:http-referrer=https://saraydorf.de/tv/player/webplayer/?s=https://saraydorf.de/cors/tinhls_proxy.php?url=https://zeus728177.cfd/m/AZeC9SABvAjm0X-frGHthaZ8gYL5wJoCB9tR73Qmraz8o3bbloGO4NBpNw
-https://saraydorf.de/cors/tinhls_proxy.php?url=https://zeus728177.cfd/m/AZ23FRgHsAS9vDqw87NYPrVPle8GMP4jkVC_GAfnkQsx-wyhjP-HC9Qcmg
+https://newre.margutm.su/bein5tr/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Wrestling" tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhCGzNeA4vcVxBLPlDx_JGHZfyuxrCprE_YIwAbsxumA&s=10" group-title="Spor",Wrestling
 https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/4d17ea63-8f35-4e80-ab81-d0e64529786d/0.m3u8
 #EXTINF:-1 tvg-name="SDM Sinema" tvg-id="" tvg-logo="https://imgs.search.brave.com/4145mf_jSglOQ1vdyHn0U0HVjFfO4twMKk5JliOa4_8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA1LzE4Lzg5Lzc3/LzM2MF9GXzUxODg5/NzcwNl91UjFyam9x/VUJ1MnVhbUxQRVZj/R21ITUQ2aUVuS2Fy/Wi5qcGc" group-title="Sinema",SDM Sinema
